@@ -1,1 +1,763 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><link rel="shortcut icon" href="./favicon.ico"/><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/><meta http-equiv="Pragma" content="no-cache"/><meta http-equiv="Expires" content="0"/><meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no"/><meta name="theme-color" content="#000000"/><title>Office Scripts</title><script>var url=window.location.href,isLocal=0===url.indexOf("https://localhost:3003/");window.OsfOptOut=isLocal,window.useAssociatedActionsOnly=!0</script><style>*,::after,::before{padding:0;margin:0;-webkit-box-sizing:inherit;box-sizing:inherit}html{font-size:62.5%}body{font-family:"Segoe UI Web (Arabic)","Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,"Helvetica Neue",sans-serif!important;color:#323b3a;font-size:14px;-webkit-box-sizing:border-box;box-sizing:border-box;overscroll-behavior-y:none;background-color:#fff;overflow:hidden}#loadingWrapper{background:#f5f5f5;width:100%;height:100%;position:absolute}#loading{position:absolute;z-index:2000000;color:#212121;background:#f5f5f5;height:100%;width:100%;display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:center;-ms-flex-pack:center;justify-content:center}#loading>img{height:120px;margin-bottom:15px}#loading>h1{color:#666;margin-top:10px;margin-bottom:10px;margin-left:8px}#loading>h2{color:#999;max-width:250px;text-align:center}#loading>a{color:#999!important;margin-top:10px}@media only screen and (max-width:500px){#loading>pre{padding:0 30px}}#loading>.loading-indicator{-webkit-box-sizing:border-box;box-sizing:border-box;text-align:center;border:2px solid #9fcdb3;border-top:2px solid #217346;border-radius:50%;width:30px;height:30px;animation:loading-animation 1s linear infinite}@-webkit-keyframes loading-animation{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}@keyframes loading-animation{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}#errorRoot{height:100%;width:100%;display:block;padding:0 1.6rem 1.6rem;background:#f5f5f5;height:100vh;min-height:100vh;width:100%;display:flex;flex-direction:column}#errorRoot label{display:block;padding-top:5px;padding-bottom:5px}#errorRoot #errorHeader{font-size:15px;font-weight:600}#errorRoot #errorDescription{font-size:12px}#errorRoot #errorFooter{font-size:12px}#errorRoot .endJustifiedFlexWrapper{width:100%;display:flex;justify-content:flex-end}#errorRoot button{background-color:#217346;color:#fff;font-size:12px;font-weight:600;min-width:80px;height:2.6rem;border-color:transparent;outline:transparent;border-width:1px;border-radius:2px;margin-top:2.4rem}#errorRoot button:hover{background-color:#0f522d}#errorRoot button:active{background-color:#084121}#errorRoot pre{font-size:100%;color:#999;margin-top:10px;max-height:50%;max-width:100%;padding:0 80px;word-break:break-all;white-space:pre-wrap;overflow-y:auto}</style><meta name="Content-Security-Policy" content="default-src 'none' ; script-src 'self' 'unsafe-inline' https://alcdn.msauth.net https://appsforoffice.microsoft.com ; img-src 'self' data: ; style-src 'unsafe-inline' ; font-src 'self' data: https://res-1.cdn.office.net https://spoprod-a.akamaihd.net ; frame-src 'self' https://telemetryservice.firstpartyapps.oaspapps.com https://login.microsoftonline.com https://microsoft-onmicrosoft-com.access.mcas.ms ; connect-src 'self' https://login.microsoftonline.com https://browser.events.data.microsoft.com https://graph.microsoft.com https://graph.svc.sovcloud.fr https://graph.osi.office365.us https://graph.dod.office365.us https://*.powerautomate.com https://*.events.data.microsoft.com https://*.api.flow.microsoft.com https://res.cdn.office.net https://login.live.com https://*.access.mcas.ms https://*.access.mcas-gov.ms https://eu-mobile.events.data.microsoft.com https://microsoft-my.sharepoint-df.com ; require-trusted-types-for 'script' ; trusted-types script-url#webpack officejs officejs-domparser officejs-url ;"><script defer="defer">(()=>{"use strict";var e={},t={};function r(a){var c=t[a];if(void 0!==c)return c.exports;var f=t[a]={id:a,loaded:!1,exports:{}};return e[a].call(f.exports,f,f.exports,r),f.loaded=!0,f.exports}r.m=e,r.amdO={},(()=>{var e=[];r.O=(t,a,c,f)=>{if(!a){var o=1/0;for(i=0;i<e.length;i++){a=e[i][0],c=e[i][1],f=e[i][2];for(var d=!0,n=0;n<a.length;n++)(!1&f||o>=f)&&Object.keys(r.O).every((e=>r.O[e](a[n])))?a.splice(n--,1):(d=!1,f<o&&(o=f));if(d){e.splice(i--,1);var b=c();void 0!==b&&(t=b)}}return t}f=f||0;for(var i=e.length;i>0&&e[i-1][2]>f;i--)e[i]=e[i-1];e[i]=[a,c,f]}})(),r.n=e=>{var t=e&&e.__esModule?()=>e.default:()=>e;return r.d(t,{a:t}),t},(()=>{var e,t=Object.getPrototypeOf?e=>Object.getPrototypeOf(e):e=>e.__proto__;r.t=function(a,c){if(1&c&&(a=this(a)),8&c)return a;if("object"==typeof a&&a){if(4&c&&a.__esModule)return a;if(16&c&&"function"==typeof a.then)return a}var f=Object.create(null);r.r(f);var o={};e=e||[null,t({}),t([]),t(t)];for(var d=2&c&&a;"object"==typeof d&&!~e.indexOf(d);d=t(d))Object.getOwnPropertyNames(d).forEach((e=>o[e]=()=>a[e]));return o.default=()=>a,r.d(f,o),f}})(),r.d=(e,t)=>{for(var a in t)r.o(t,a)&&!r.o(e,a)&&Object.defineProperty(e,a,{enumerable:!0,get:t[a]})},r.f={},r.e=e=>Promise.all(Object.keys(r.f).reduce(((t,a)=>(r.f[a](e,t),t)),[])),r.u=e=>1909===e?"1909.a8633ee4.js":4714===e?"4714.b63b6c3c.js":2152===e?"2152.1e740448.js":3677===e?"3677.ef424f21.js":1908===e?"1908.060c8b79.js":({932:"run-from-button",1715:"LocalStorageConsent",2178:"notfound",3275:"LocalStorageWorkbook",3293:"LocalStorageUsers",4261:"office.script.sync",4835:"office.script.synchronous.intellisense.types",5225:"LocalStorageVersion",6008:"editor",7504:"office.script.synchronous.library",7537:"office.script.synchronous.intellisense.synchronous.preview",7594:"about",8456:"office.script.synchronous.intellisense.batch",8773:"power-automate",8943:"office.script.synchronous.intellisense.synchronous",9777:"recorder"}[e]||e)+"."+{50:"81bcfa68",106:"6efa7fdb",362:"911f4102",402:"b5aa3350",559:"6962216c",564:"82b4bc74",572:"48ba99e9",598:"a67ad56f",632:"f72f9e19",658:"7c9b90a8",672:"38870271",738:"5a532bcb",787:"69e3357f",932:"02964988",962:"519af2f7",968:"72801b8d",974:"380e6dfc",976:"4cbcde2d",1042:"1eaf8078",1072:"d7e8d762",1106:"1cb898df",1128:"c4fc7cd7",1244:"78d6f28d",1250:"78124570",1299:"02a216b8",1354:"c230dac6",1374:"aa40e8bb",1444:"d2df1f22",1468:"a0e19e50",1514:"329d47e9",1548:"42f4c6ba",1551:"8f770198",1634:"49d1a06f",1674:"d0808f02",1715:"a5540e66",1717:"46e6ae1c",1770:"98549e90",1790:"29f1e6ac",1859:"ec0ad7a1",1994:"fba1019d",2156:"11604d46",2178:"aaad3989",2200:"2922696c",2210:"6d74fbd2",2326:"27112dfc",2338:"424d2466",2362:"3f73d3d3",2369:"740fcd46",2442:"cdd85337",2481:"a48759c7",2573:"fb0d5cd9",2653:"5d24f789",2674:"81ec70db",2705:"077c2dfa",2870:"f51be411",3039:"453215cc",3076:"62de1cce",3126:"8edae53d",3164:"3c12b6fb",3201:"4bfd2033",3205:"66134984",3275:"a6e7bf8f",3282:"177de2a6",3293:"ac939ba3",3329:"9cb6b2da",3420:"231bfa76",3430:"c8382908",3763:"ef9e0d60",3892:"177bc618",4016:"b33217e7",4058:"c450e201",4094:"37db993e",4128:"4b681774",4170:"b44717c5",4183:"0d49f50f",4210:"41f27a4a",4240:"6389ef1e",4261:"b8dd2068",4316:"fc2f6beb",4346:"6ab37e06",4358:"c8125f73",4470:"09ba3d57",4474:"ae832450",4517:"1cd1e537",4642:"aa4d3d64",4751:"c79fe23f",4754:"905d2606",4770:"a10e8b96",4782:"02123cad",4822:"757f6675",4835:"fed22594",4930:"87f6cbb8",5031:"b579a15e",5058:"8e83f4c3",5092:"a14c6d4b",5142:"ebb12d06",5156:"d1b11cc7",5164:"390ef52d",5225:"f60306da",5318:"9ef07e23",5346:"a4a149a2",5352:"d8ef9633",5354:"eb732b35",5391:"1bdb5a30",5420:"af4e5929",5473:"2f2ebec2",5520:"af59e262",5621:"8d6c83dc",5662:"0840d427",5758:"eec2b250",5874:"73f6cd73",5891:"e1a51551",5902:"06f0cb57",5916:"8e7d2ca4",5953:"55242b0e",6008:"75df2934",6026:"d1eb290b",6034:"387cf54a",6077:"05842a90",6082:"6eaf6a22",6128:"5687b5e5",6130:"6f6abd14",6188:"de3de6b8",6295:"73604e47",6444:"439cee34",6471:"61198351",6510:"9033ee98",6561:"5d2bccd2",6592:"a43f01f0",6608:"06a0276c",6676:"f61d1769",6738:"f962bd9e",6748:"3e58a3ef",6786:"9f25b074",6898:"54fde2c4",6900:"f0ae551a",7244:"0885de0e",7254:"a369c600",7349:"28ef22f8",7374:"283e5e59",7397:"1bf64919",7432:"6fb543f0",7498:"e65ec1a2",7504:"29fa7b01",7537:"5b881c8e",7594:"b76f79dc",7694:"86d438db",7771:"08066145",7801:"1ee830c5",7868:"ce781019",7873:"ad0f4819",7886:"83ce6ecc",7911:"7490376e",7918:"1c06d29e",7925:"2fe9bad5",7940:"e81127a8",7952:"37b6a30e",8006:"059d55f2",8172:"5587b14c",8196:"6ba5ca25",8206:"7cc9a0ed",8226:"118367fb",8314:"48c2670f",8328:"d863fe3b",8346:"3fc6e340",8428:"1f371223",8456:"e5dc90cd",8566:"8b89649c",8595:"d35e9e56",8688:"f373dc54",8752:"29b52b4d",8773:"589ebeea",8811:"6c6066a1",8834:"575a2f56",8888:"413458a3",8943:"82ffd9b9",8962:"32d79b90",8974:"f9b8d398",9108:"37903604",9110:"f4880b81",9118:"e061e68a",9185:"80852e95",9246:"49585332",9306:"455cd539",9327:"0c6532eb",9347:"b5dbd242",9427:"588288b5",9441:"d008c7fc",9442:"4bcb482a",9450:"38a82ef8",9520:"a2a96204",9559:"f5cf4ddd",9618:"b98ea1d7",9682:"86f43b61",9698:"4e8b1591",9777:"bf5ef2a1",9819:"4dfc1a33",9858:"b8e38e76",9958:"f23c0617"}[e]+".chunk.js",r.miniCssF=e=>"static/css/"+e+".ac280bbd.chunk.css",r.g=function(){if("object"==typeof globalThis)return globalThis;try{return this||new Function("return this")()}catch(e){if("object"==typeof window)return window}}(),r.hmd=e=>((e=Object.create(e)).children||(e.children=[]),Object.defineProperty(e,"exports",{enumerable:!0,set:()=>{throw new Error("ES Modules may not assign module.exports or exports.*, Use ESM export syntax, instead: "+e.id)}}),e),r.o=(e,t)=>Object.prototype.hasOwnProperty.call(e,t),(()=>{var e={},t="maker-code-editor:";r.l=(a,c,f,o)=>{if(e[a])e[a].push(c);else{var d,n;if(void 0!==f)for(var b=document.getElementsByTagName("script"),i=0;i<b.length;i++){var s=b[i];if(s.getAttribute("src")==a||s.getAttribute("data-webpack")==t+f){d=s;break}}d||(n=!0,(d=document.createElement("script")).charset="utf-8",d.timeout=120,r.nc&&d.setAttribute("nonce",r.nc),d.setAttribute("data-webpack",t+f),d.src=r.tu(a)),e[a]=[c];var l=(t,r)=>{d.onerror=d.onload=null,clearTimeout(u);var c=e[a];if(delete e[a],d.parentNode&&d.parentNode.removeChild(d),c&&c.forEach((e=>e(r))),t)return t(r)},u=setTimeout(l.bind(null,void 0,{type:"timeout",target:d}),12e4);d.onerror=l.bind(null,d.onerror),d.onload=l.bind(null,d.onload),n&&document.head.appendChild(d)}}})(),r.r=e=>{"undefined"!=typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})},(()=>{var e;r.tt=()=>{if(void 0===e&&(e={createScriptURL:e=>e},"undefined"!=typeof trustedTypes&&trustedTypes.createPolicy))try{e=trustedTypes.createPolicy("script-url#webpack",e)}catch(e){console.warn('Could not create trusted-types policy "script-url#webpack"')}return e}})(),r.tu=e=>r.tt().createScriptURL(e),r.p="./",(()=>{var e=e=>new Promise(((t,a)=>{var c=r.miniCssF(e),f=r.p+c;if(((e,t)=>{for(var r=document.getElementsByTagName("link"),a=0;a<r.length;a++){var c=(o=r[a]).getAttribute("data-href")||o.getAttribute("href");if("stylesheet"===o.rel&&(c===e||c===t))return o}var f=document.getElementsByTagName("style");for(a=0;a<f.length;a++){var o;if((c=(o=f[a]).getAttribute("data-href"))===e||c===t)return o}})(c,f))return t();((e,t,r,a)=>{var c=document.createElement("link");c.rel="stylesheet",c.type="text/css",c.onerror=c.onload=f=>{if(c.onerror=c.onload=null,"load"===f.type)r();else{var o=f&&("load"===f.type?"missing":f.type),d=f&&f.target&&f.target.href||t,n=new Error("Loading CSS chunk "+e+" failed.\n("+d+")");n.code="CSS_CHUNK_LOAD_FAILED",n.type=o,n.request=d,c.parentNode.removeChild(c),a(n)}},c.href=t,document.head.appendChild(c)})(e,f,t,a)})),t={4577:0};r.f.miniCss=(r,a)=>{t[r]?a.push(t[r]):0!==t[r]&&{1548:1}[r]&&a.push(t[r]=e(r).then((()=>{t[r]=0}),(e=>{throw delete t[r],e})))}})(),(()=>{r.b=document.baseURI||self.location.href;var e={4577:0};r.f.j=(t,a)=>{var c=r.o(e,t)?e[t]:void 0;if(0!==c)if(c)a.push(c[2]);else if(4577!=t){var f=new Promise(((r,a)=>c=e[t]=[r,a]));a.push(c[2]=f);var o=r.p+r.u(t),d=new Error;r.l(o,(a=>{if(r.o(e,t)&&(0!==(c=e[t])&&(e[t]=void 0),c)){var f=a&&("load"===a.type?"missing":a.type),o=a&&a.target&&a.target.src;d.message="Loading chunk "+t+" failed.\n("+f+": "+o+")",d.name="ChunkLoadError",d.type=f,d.request=o,c[1](d)}}),"chunk-"+t,t)}else e[t]=0},r.O.j=t=>0===e[t];var t=(t,a)=>{var c,f,o=a[0],d=a[1],n=a[2],b=0;if(o.some((t=>0!==e[t]))){for(c in d)r.o(d,c)&&(r.m[c]=d[c]);if(n)var i=n(r)}for(t&&t(a);b<o.length;b++)f=o[b],r.o(e,f)&&e[f]&&e[f][0](),e[f]=0;return r.O(i)},a=self.webpackChunkmaker_code_editor=self.webpackChunkmaker_code_editor||[];a.forEach(t.bind(null,0)),a.push=t.bind(null,a.push.bind(a))})(),r.nc=void 0})()</script><script defer="defer" src="./9266.4b1fc507.js"></script><script defer="defer" src="./1605.28ffcc89.js"></script><script defer="defer" src="./9239.88f1a1a9.js"></script><script defer="defer" src="./8903.3e548228.js"></script><script defer="defer" src="./main.caa3b20b.js"></script><link href="./static/css/main.cc196895.css" rel="stylesheet"></head><body class="ms-Fabric"><noscript>You need to enable JavaScript to enable this functionality.</noscript><div id="errorRoot" style="display:none"><label id="errorHeader" class="ms-label">Error</label> <label id="errorDescription" class="ms-label">An unexpected error occurred.</label> <button id="feedbackButton" style="display:none" class="ms-button" onclick='OfficeFirstParty.UserFeedback.CollectUserFeedback(3,1,"Extensibility\\Office Scripts",{})'><label id="feedBackText"></label></button> <label id="errorFooter" class="ms-label"></label><div class="endJustifiedFlexWrapper"><button id="refreshButton" class="ms-button" onclick="location.reload(!0)">Refresh</button></div></div><div id="loadingWrapper"><div id="loading" style="visibility:hidden"><div class="loading-indicator"></div><h2 class="ms-font-m"></h2></div></div><div id="root"></div></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rahma Ras — Data Science & AI</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Fraunces:ital,wght@0,300;0,600;1,300;1,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --cyan: #00d4ff;
+  --cyan2: #0099cc;
+  --blue: #1a6fff;
+  --purple: #7c3aed;
+  --green: #10b981;
+  --bg: #050a12;
+  --bg2: #0a1628;
+  --bg3: #0f2040;
+  --border: rgba(0,212,255,0.12);
+  --border2: rgba(0,212,255,0.25);
+  --text: #e2e8f0;
+  --muted: #64748b;
+  --card-shadow: 0 4px 32px rgba(0,212,255,0.08);
+  --glow: 0 0 20px rgba(0,212,255,0.25);
+  --glow2: 0 0 40px rgba(0,212,255,0.15);
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { font-family:'Plus Jakarta Sans',sans-serif; background:var(--bg); color:var(--text); overflow-x:hidden; }
+::-webkit-scrollbar{width:5px;}
+::-webkit-scrollbar-track{background:var(--bg);}
+::-webkit-scrollbar-thumb{background:var(--cyan);border-radius:3px;}
+
+nav{position:fixed;top:0;left:0;right:0;z-index:300;padding:1rem 3rem;display:flex;justify-content:space-between;align-items:center;background:rgba(5,10,18,0.88);border-bottom:1px solid var(--border);backdrop-filter:blur(20px);transition:box-shadow 0.3s;}
+nav.scrolled{box-shadow:0 4px 30px rgba(0,212,255,0.1);}
+.nav-logo{font-size:1.2rem;font-weight:800;text-decoration:none;background:linear-gradient(120deg,var(--cyan),var(--blue));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.nav-links{display:flex;gap:0.2rem;align-items:center;}
+.nav-links a{font-size:0.85rem;font-weight:500;color:var(--muted);text-decoration:none;padding:0.45rem 0.85rem;border-radius:10px;transition:all 0.2s;}
+.nav-links a:hover{background:rgba(0,212,255,0.08);color:var(--cyan);}
+.nav-cta{padding:0.5rem 1.3rem !important;background:linear-gradient(135deg,var(--cyan),var(--blue)) !important;color:white !important;border-radius:100px !important;font-weight:600 !important;font-size:0.85rem !important;box-shadow:var(--glow);transition:all 0.2s !important;}
+.nav-cta:hover{transform:translateY(-1px) !important;box-shadow:0 0 30px rgba(0,212,255,0.4) !important;}
+
+.teach-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;perspective:1200px;}
+.t3d{position:relative;border-radius:24px;padding:2rem 1.75rem;background:linear-gradient(160deg,rgba(14,28,54,0.95),rgba(8,16,32,0.95));border:1.5px solid rgba(0,212,255,0.18);transform-style:preserve-3d;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out,box-shadow .3s,border-color .3s;box-shadow:0 20px 50px rgba(0,0,0,0.45);will-change:transform;}
+.t3d:hover{border-color:rgba(0,212,255,0.5);box-shadow:0 30px 70px rgba(0,0,0,0.55),0 0 40px rgba(0,212,255,0.15);}
+.t3d::after{content:'';position:absolute;inset:0;border-radius:24px;pointer-events:none;background:radial-gradient(circle at var(--gx,50%) var(--gy,0%),rgba(255,255,255,0.10),transparent 55%);}
+.t3d.feat{grid-column:1/-1;display:grid;grid-template-columns:240px 1fr;gap:2.25rem;align-items:center;border-color:rgba(124,58,237,0.4);background:linear-gradient(135deg,rgba(26,20,66,0.95),rgba(8,18,40,0.95));}
+.t3d-stat{transform:translateZ(28px);padding-right:2.2rem;font-family:'Fraunces',serif;font-weight:700;line-height:1;background:linear-gradient(135deg,var(--cyan),var(--blue) 55%,var(--purple));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;font-size:2.6rem;margin-bottom:0.35rem;}
+.feat .t3d-stat{font-size:6rem;}
+.t3d-statlbl{transform:translateZ(22px);font-size:0.72rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--cyan);margin-bottom:1.1rem;}
+.t3d-icon{position:absolute;top:1.25rem;right:1.25rem;transform:translateZ(36px);font-size:1.6rem;filter:drop-shadow(0 8px 12px rgba(0,0,0,0.5));}
+.t3d h3{transform:translateZ(20px);font-size:1.1rem;font-weight:700;color:var(--text);margin-bottom:0.3rem;line-height:1.35;}
+.feat h3{font-size:1.45rem;}
+.t3d-meta{transform:translateZ(16px);font-size:0.8rem;color:var(--cyan);font-weight:600;margin-bottom:0.9rem;}
+.t3d ul{transform:translateZ(10px);list-style:none;padding:0;margin:0 0 1rem;}
+.t3d li{font-size:0.88rem;color:var(--muted);line-height:1.65;padding-left:1rem;position:relative;margin-bottom:0.35rem;}
+.t3d li::before{content:'';position:absolute;left:0;top:0.62em;width:6px;height:6px;border-radius:50%;background:var(--cyan);}
+.t3d-link{transform:translateZ(18px);display:inline-flex;align-items:center;gap:0.4rem;font-size:0.8rem;font-weight:700;color:var(--cyan);text-decoration:none;border:1.5px solid rgba(0,212,255,0.35);border-radius:100px;padding:0.4rem 0.9rem;background:rgba(0,212,255,0.06);}
+.t3d-link:hover{background:rgba(0,212,255,0.16);}
+.feat-badges{transform:translateZ(16px);display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:1rem;}
+.feat-badges span{font-size:0.72rem;font-weight:700;padding:0.3rem 0.75rem;border-radius:100px;background:rgba(124,58,237,0.18);color:#c4b5fd;border:1px solid rgba(124,58,237,0.4);}
+@media(max-width:900px){.teach-grid{grid-template-columns:1fr;}.t3d.feat{grid-template-columns:1fr;gap:0.5rem;}.feat .t3d-stat{font-size:4.5rem;}}
+/* HERO */
+.hero-section{position:relative;width:100%;min-height:100vh;overflow:hidden;display:flex;align-items:center;padding:8rem 3rem 4rem;}
+#heroCanvas{position:absolute;inset:0;width:100%;height:100%;z-index:0;}
+.hero-inner{position:relative;z-index:2;max-width:1100px;margin:0 auto;width:100%;display:grid;grid-template-columns:1fr 380px;gap:4rem;align-items:center;}
+.hero-badge{display:inline-flex;align-items:center;gap:0.5rem;background:rgba(0,212,255,0.08);border:1.5px solid rgba(0,212,255,0.25);border-radius:100px;padding:0.4rem 1.1rem;font-size:0.76rem;font-weight:700;color:var(--cyan);letter-spacing:0.06em;text-transform:uppercase;margin-bottom:1.5rem;opacity:0;animation:fadeUp 0.7s 0.2s ease both;}
+.badge-dot{width:8px;height:8px;background:var(--cyan);border-radius:50%;animation:pulse 2s infinite;box-shadow:0 0 8px var(--cyan);}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1);}50%{opacity:0.5;transform:scale(1.4);}}
+.hero-name{font-family:'Fraunces',serif;font-size:clamp(3rem,6.5vw,5.5rem);font-weight:600;line-height:1.05;margin-bottom:1.1rem;opacity:0;animation:nameReveal 1s 0.4s cubic-bezier(0.22,1,0.36,1) both;}
+.hero-name .first{color:var(--text);}
+.hero-name .last{background:linear-gradient(120deg,var(--cyan) 0%,var(--blue) 60%,var(--purple) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;font-style:italic;}
+@keyframes nameReveal{from{opacity:0;transform:translateY(40px);filter:blur(8px);}to{opacity:1;transform:translateY(0);filter:blur(0);}}
+.hero-typing{font-size:clamp(0.95rem,2vw,1.2rem);font-weight:600;color:var(--muted);margin-bottom:1.75rem;min-height:1.8rem;opacity:0;animation:fadeUp 0.7s 0.9s ease both;}
+.typing-prefix{color:var(--text);}
+.role-stage{position:relative;height:176px;max-width:560px;margin:-0.6rem 0 0.6rem;opacity:0;animation:fadeUp 0.7s 0.9s ease both;}
+.role-bar{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);height:60px;background:#eef4fb;border-radius:999px;display:flex;align-items:center;padding:0 8px 0 22px;z-index:2;box-shadow:0 10px 40px rgba(0,212,255,0.18),0 0 0 1px rgba(255,255,255,0.4);}
+.role-bar svg{width:20px;height:20px;flex:none;}
+.role-name{font-size:1.15rem;color:#0c2a40;margin-left:12px;font-weight:600;white-space:nowrap;}
+.role-cursor{width:2px;height:22px;background:#0c2a40;margin-left:3px;animation:blink 1s step-end infinite;}
+.role-wheel{position:absolute;right:7px;top:0;bottom:0;width:58%;perspective:700px;z-index:3;pointer-events:none;}
+.role-item{position:absolute;left:0;right:0;top:50%;height:46px;margin-top:-23px;border-radius:999px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:1rem;padding:0 12px;white-space:nowrap;transition:transform .7s cubic-bezier(.2,.8,.2,1),opacity .7s,background .7s,color .7s;}
+@media(max-width:600px){.role-name{font-size:0.88rem;margin-left:8px}.role-cursor{display:none}.role-bar{padding-left:14px}.role-item{font-size:0.78rem;white-space:normal;line-height:1.15}.role-wheel{width:calc(100% - 150px)}}
+.typing-word{background:linear-gradient(120deg,var(--cyan),var(--blue));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.cursor-blink{display:inline-block;width:2px;height:1.1em;background:var(--cyan);margin-left:2px;vertical-align:middle;animation:blink 0.8s step-end infinite;}
+@keyframes blink{0%,100%{opacity:1;}50%{opacity:0;}}
+.hero-sub{font-size:0.975rem;color:var(--muted);line-height:1.8;max-width:480px;margin-bottom:2rem;opacity:0;animation:fadeUp 0.7s 1.1s ease both;}
+@property --ang{syntax:'<angle>';initial-value:0deg;inherits:false;}
+.news-pill{position:relative;display:inline-flex;align-items:center;gap:0.6rem;padding:0.45rem 1rem 0.45rem 0.45rem;border-radius:100px;background:rgba(10,18,36,0.9);font-size:0.82rem;color:var(--text);margin-bottom:1rem;white-space:nowrap;opacity:0;animation:fadeUp 0.7s 0.1s ease both;text-decoration:none;max-width:100%;}
+.news-pill::before{content:'';position:absolute;inset:-1.5px;border-radius:100px;padding:1.5px;background:conic-gradient(from var(--ang),var(--cyan),var(--purple),var(--blue),var(--cyan));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:spinb 4s linear infinite;}
+@keyframes spinb{to{--ang:360deg;}}
+.news-tag{background:linear-gradient(135deg,var(--cyan),var(--blue));color:#04263a;font-weight:800;font-size:0.68rem;letter-spacing:0.08em;padding:0.25rem 0.6rem;border-radius:100px;flex:none;}
+.news-txt b{color:var(--cyan);font-weight:700;}
+.btn-cv{background:rgba(0,212,255,0.1);color:var(--cyan);border:1.5px solid rgba(0,212,255,0.45);}
+.btn-cv:hover{background:rgba(0,212,255,0.18);transform:translateY(-2px);}
+@media(max-width:600px){.news-pill{font-size:0.74rem;white-space:normal;line-height:1.35;}}
+.hero-btns{display:flex;gap:0.75rem;flex-wrap:wrap;margin-bottom:2.5rem;opacity:0;animation:fadeUp 0.7s 1.3s ease both;}
+.hero-stats{display:flex;gap:2rem;flex-wrap:wrap;padding-top:1.75rem;border-top:1px solid var(--border);opacity:0;animation:fadeUp 0.7s 1.5s ease both;}
+.h-stat-val{font-family:'Fraunces',serif;font-size:2rem;font-weight:600;background:linear-gradient(135deg,var(--cyan),var(--blue));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1;}
+.h-stat-lbl{font-size:0.72rem;color:var(--muted);font-weight:600;letter-spacing:0.04em;margin-top:0.2rem;}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:translateY(0);}}
+
+/* PHOTO */
+.photo-side{position:relative;opacity:0;animation:photoEntrance 1.2s 0.6s cubic-bezier(0.22,1,0.36,1) both;}
+@keyframes photoEntrance{from{opacity:0;transform:translateX(60px) scale(0.9);}to{opacity:1;transform:translateX(0) scale(1);}}
+.photo-glow-ring{position:absolute;inset:-18px;border-radius:36px;background:linear-gradient(140deg,var(--cyan),var(--blue),var(--purple));opacity:0.2;filter:blur(28px);z-index:0;animation:glowPulse 4s 2.2s ease-in-out infinite;}
+@keyframes glowPulse{0%,100%{opacity:0.15;transform:scale(1);}50%{opacity:0.35;transform:scale(1.03);}}
+.photo-border-ring{position:absolute;inset:-3px;border-radius:32px;z-index:1;background:linear-gradient(135deg,var(--cyan),var(--blue),var(--purple));opacity:0.7;}
+.photo-card{position:relative;z-index:2;border-radius:28px;overflow:hidden;background:var(--bg2);border:2px solid rgba(0,212,255,0.2);box-shadow:var(--glow2);animation:photoFloat 4s ease-in-out infinite;}
+@keyframes photoFloat{0%,100%{transform:translateY(0px);}50%{transform:translateY(-10px);}}
+.photo-card img{width:100%;height:440px;object-fit:cover;object-position:center top;display:block;}
+.photo-badge{position:absolute;bottom:-16px;left:50%;transform:translateX(-50%);z-index:3;background:var(--bg2);border-radius:14px;padding:0.65rem 1.25rem;box-shadow:var(--glow);display:flex;align-items:center;gap:0.6rem;white-space:nowrap;font-size:0.82rem;font-weight:700;color:var(--cyan);border:1.5px solid var(--border2);animation:badgePop 0.5s 1.8s cubic-bezier(0.34,1.56,0.64,1) both;}
+@keyframes badgePop{from{opacity:0;transform:translateX(-50%) scale(0.5);}to{opacity:1;transform:translateX(-50%) scale(1);}}
+.skill-chip{position:absolute;z-index:4;background:rgba(10,22,40,0.95);border-radius:12px;padding:0.45rem 0.85rem;box-shadow:var(--glow);font-size:0.74rem;font-weight:700;display:flex;align-items:center;gap:0.35rem;white-space:nowrap;border:1px solid var(--border2);color:var(--cyan);}
+.chip-a{top:10%;left:-30px;animation:chipIn 0.5s 1.8s ease both,chipFloat2 3.5s 2.3s ease-in-out infinite;}
+.chip-b{top:35%;right:-30px;color:#a78bfa !important;border-color:rgba(167,139,250,0.3) !important;animation:chipIn 0.5s 2.0s ease both,chipFloat2 3.5s 2.5s ease-in-out infinite;}
+.chip-c{top:62%;left:-30px;color:#34d399 !important;border-color:rgba(52,211,153,0.3) !important;animation:chipIn 0.5s 2.2s ease both,chipFloat2 3.5s 2.7s ease-in-out infinite;}
+.chip-d{top:15%;right:-28px;color:#f59e0b !important;border-color:rgba(245,158,11,0.3) !important;animation:chipIn 0.5s 2.4s ease both,chipFloat2 3.5s 2.9s ease-in-out infinite;}
+@keyframes chipIn{from{opacity:0;transform:scale(0.5);}to{opacity:1;transform:scale(1);}}
+@keyframes chipFloat2{0%,100%{transform:translateY(0);}50%{transform:translateY(-7px);}}
+.scroll-hint{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);z-index:2;display:flex;flex-direction:column;align-items:center;gap:0.4rem;opacity:0;animation:fadeUp 0.7s 2s ease both;}
+.scroll-hint span{font-size:0.7rem;color:var(--muted);font-weight:600;letter-spacing:0.1em;text-transform:uppercase;}
+.scroll-arrow{width:28px;height:28px;border:1.5px solid rgba(0,212,255,0.3);border-radius:50%;display:flex;align-items:center;justify-content:center;animation:bounce 2s ease-in-out infinite;font-size:0.7rem;color:var(--cyan);}
+@keyframes bounce{0%,100%{transform:translateY(0);}50%{transform:translateY(6px);}}
+
+/* BUTTONS */
+.btn{padding:0.8rem 1.6rem;border-radius:14px;text-decoration:none;font-size:0.9rem;font-weight:600;display:inline-flex;align-items:center;gap:0.45rem;transition:all 0.22s;cursor:pointer;}
+.btn-grad{background:linear-gradient(135deg,var(--cyan),var(--blue));color:white;box-shadow:var(--glow);}
+.btn-grad:hover{transform:translateY(-2px);box-shadow:0 0 30px rgba(0,212,255,0.5);}
+.btn-white{background:rgba(255,255,255,0.05);color:var(--text);border:1.5px solid var(--border2);}
+.btn-white:hover{border-color:var(--cyan);transform:translateY(-2px);background:rgba(0,212,255,0.08);}
+
+/* SECTIONS */
+.section{position:relative;z-index:1;padding:6rem 3rem;}
+.section-inner{max-width:1100px;margin:0 auto;}
+.section-dark{background:var(--bg);}
+.section-alt{background:var(--bg2);}
+.s-eyebrow{font-size:0.74rem;font-weight:800;text-transform:uppercase;letter-spacing:0.12em;color:var(--cyan);margin-bottom:0.6rem;}
+.s-title{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(1.9rem,3.5vw,2.8rem);line-height:1.1;margin-bottom:2.75rem;color:var(--text);}
+
+/* FEATURED */
+.featured{background:var(--bg2);border:1px solid var(--border);border-radius:28px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;box-shadow:var(--card-shadow);margin-bottom:1.5rem;transition:transform 0.3s,box-shadow 0.3s;}
+.featured:hover{transform:translateY(-4px);box-shadow:0 16px 56px rgba(0,212,255,0.12);}
+.feat-vis{background:linear-gradient(160deg,rgba(0,212,255,0.05) 0%,rgba(26,111,255,0.05) 60%,rgba(124,58,237,0.05) 100%);padding:3rem 2.5rem;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2rem;position:relative;overflow:hidden;border-right:1px solid var(--border);}
+.feat-vis::before{content:'';position:absolute;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(0,212,255,0.08),transparent 70%);top:50%;left:50%;transform:translate(-50%,-50%);}
+.ring-wrap{position:relative;width:150px;height:150px;flex-shrink:0;}
+.ring-wrap svg{transform:rotate(-90deg);}
+.ring-bg{fill:none;stroke:rgba(0,212,255,0.1);stroke-width:10;}
+.ring-fill{fill:none;stroke:url(#rGrad);stroke-width:10;stroke-linecap:round;stroke-dasharray:408;stroke-dashoffset:40.8;animation:drawRing 2s 0.8s cubic-bezier(0.4,0,0.2,1) both;}
+@keyframes drawRing{from{stroke-dashoffset:408}to{stroke-dashoffset:40.8}}
+.ring-center{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center;}
+.ring-val{font-family:'Fraunces',serif;font-size:2rem;font-weight:600;background:linear-gradient(135deg,var(--cyan),var(--blue));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1;}
+.ring-sub{font-size:0.68rem;color:var(--muted);font-weight:600;letter-spacing:0.05em;text-transform:uppercase;}
+.feat-metrics{display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;position:relative;z-index:1;}
+.feat-met{background:rgba(0,212,255,0.05);border-radius:12px;padding:0.65rem 1rem;text-align:center;border:1px solid var(--border);}
+.feat-met-val{font-size:1.1rem;font-weight:700;color:var(--cyan);}
+.feat-met-lbl{font-size:0.67rem;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:0.04em;margin-top:0.15rem;}
+.feat-body{padding:2.75rem;display:flex;flex-direction:column;justify-content:center;}
+.feat-badge-label{display:inline-flex;align-items:center;gap:0.4rem;background:rgba(0,212,255,0.08);color:var(--cyan);font-size:0.73rem;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;border-radius:100px;padding:0.3rem 0.85rem;margin-bottom:1rem;border:1px solid var(--border2);}
+.feat-body h3{font-family:'Fraunces',serif;font-size:1.65rem;font-weight:600;line-height:1.2;margin-bottom:0.9rem;color:var(--text);}
+.feat-body p{font-size:0.92rem;color:var(--muted);line-height:1.78;margin-bottom:1.5rem;}
+.tags{display:flex;flex-wrap:wrap;gap:0.45rem;margin-bottom:1.75rem;}
+.tag{background:rgba(0,212,255,0.06);color:var(--cyan);font-size:0.74rem;font-weight:600;border-radius:100px;padding:0.28rem 0.75rem;border:1px solid var(--border);}
+.feat-links{display:flex;gap:0.75rem;flex-wrap:wrap;}
+.feat-link{text-decoration:none;font-size:0.85rem;font-weight:600;padding:0.55rem 1.1rem;border-radius:10px;display:inline-flex;align-items:center;gap:0.4rem;transition:all 0.2s;}
+.feat-link-primary{background:linear-gradient(135deg,var(--cyan),var(--blue));color:white;box-shadow:var(--glow);}
+.feat-link-primary:hover{transform:translateY(-1px);box-shadow:0 0 25px rgba(0,212,255,0.4);}
+.feat-link-ghost{border:1.5px solid var(--border2);color:var(--cyan);}
+.feat-link-ghost:hover{border-color:var(--cyan);background:rgba(0,212,255,0.08);}
+.feat-link-purple{border:1.5px solid rgba(167,139,250,0.3);color:#a78bfa;}
+.feat-link-purple:hover{border-color:#a78bfa;background:rgba(167,139,250,0.08);}
+
+/* PROJECT GRID */
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.25rem;}
+.proj-card{background:var(--bg2);border:1px solid var(--border);border-radius:20px;padding:1.75rem;transition:all 0.25s;}
+.proj-card:hover{transform:translateY(-3px);box-shadow:0 10px 36px rgba(0,212,255,0.1);border-color:var(--border2);}
+.proj-cat{font-size:0.72rem;font-weight:700;letter-spacing:0.07em;text-transform:uppercase;display:inline-block;border-radius:100px;padding:0.25rem 0.75rem;margin-bottom:0.85rem;}
+.cat-ai{background:rgba(245,158,11,0.08);color:#f59e0b;border:1px solid rgba(245,158,11,0.2);}
+.cat-data{background:rgba(0,212,255,0.06);color:var(--cyan);border:1px solid var(--border);}
+.cat-ml{background:rgba(52,211,153,0.06);color:#34d399;border:1px solid rgba(52,211,153,0.2);}
+.cat-ethics{background:rgba(167,139,250,0.06);color:#a78bfa;border:1px solid rgba(167,139,250,0.2);}
+.cat-sql{background:rgba(0,212,255,0.08);color:var(--cyan);border:1px solid var(--border2);}
+.proj-card h4{font-family:'Fraunces',serif;font-size:1.15rem;font-weight:600;margin-bottom:0.55rem;color:var(--text);}
+.proj-card p{font-size:0.875rem;color:var(--muted);line-height:1.73;margin-bottom:1.25rem;}
+
+/* TIMELINE */
+.timeline{position:relative;padding-left:2.25rem;}
+.timeline::before{content:'';position:absolute;left:0;top:8px;bottom:0;width:1px;background:linear-gradient(to bottom,var(--cyan),var(--blue),var(--purple));opacity:0.4;}
+.tl-item{position:relative;margin-bottom:2.75rem;}
+.tl-dot{position:absolute;left:-2.65rem;top:6px;width:10px;height:10px;border-radius:50%;background:var(--cyan);border:2px solid var(--bg);box-shadow:0 0 10px rgba(0,212,255,0.6);}
+.tl-header{display:flex;align-items:baseline;gap:1rem;flex-wrap:wrap;margin-bottom:0.4rem;}
+.tl-role{font-size:1rem;font-weight:700;color:var(--text);}
+.tl-company{font-size:0.875rem;font-weight:600;color:var(--cyan);}
+.tl-date{font-size:0.78rem;color:var(--muted);font-weight:500;margin-left:auto;}
+.tl-desc{list-style:none;}
+.tl-desc li{font-size:0.875rem;color:var(--muted);line-height:1.75;padding-left:1.1rem;position:relative;margin-bottom:0.2rem;}
+.tl-desc li::before{content:'—';position:absolute;left:0;color:rgba(0,212,255,0.4);}
+
+/* EDUCATION */
+.edu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.25rem;}
+.edu-card{background:var(--bg2);border:1px solid var(--border);border-radius:20px;padding:1.75rem;transition:all 0.25s;position:relative;overflow:hidden;}
+.edu-card:hover{transform:translateY(-3px);box-shadow:0 10px 36px rgba(0,212,255,0.1);}
+.edu-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--cyan),var(--blue));}
+.edu-degree{font-family:'Fraunces',serif;font-size:1.15rem;font-weight:600;margin-bottom:0.3rem;color:var(--text);}
+.edu-school{font-size:0.875rem;font-weight:600;color:var(--cyan);margin-bottom:0.3rem;}
+.edu-date{font-size:0.76rem;color:var(--muted);font-weight:500;margin-bottom:1rem;}
+.edu-gpa{display:inline-block;margin:0.2rem 0 0.9rem;padding:0.3rem 0.85rem;border-radius:100px;font-size:0.8rem;font-weight:800;color:#04263a;background:linear-gradient(135deg,var(--cyan),var(--blue));}
+.edu-courses{font-size:0.78rem;color:var(--muted);line-height:1.65;}
+.edu-courses strong{color:var(--text);font-weight:600;}
+
+/* SKILLS */
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.1rem;}
+.skill-card{background:var(--bg2);border:1px solid var(--border);border-radius:18px;padding:1.5rem;transition:all 0.25s;}
+.skill-card:hover{border-color:var(--border2);transform:translateY(-2px);box-shadow:0 8px 28px rgba(0,212,255,0.08);}
+.skill-icon{width:42px;height:42px;border-radius:12px;margin-bottom:1rem;display:flex;align-items:center;justify-content:center;font-size:1.25rem;background:rgba(0,212,255,0.06);border:1px solid var(--border);}
+.skill-card h4{font-size:0.9rem;font-weight:700;margin-bottom:0.5rem;color:var(--text);}
+.skill-card p{font-size:0.8rem;color:var(--muted);line-height:1.65;}
+
+/* CERTS */
+.certs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;}
+.cert-card{background:var(--bg2);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.5rem;display:flex;align-items:flex-start;gap:0.85rem;transition:all 0.2s;}
+.cert-card:hover{border-color:var(--border2);transform:translateY(-2px);}
+.cert-icon{width:36px;height:36px;border-radius:10px;background:rgba(0,212,255,0.06);display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0;border:1px solid var(--border);}
+.cert-name{font-size:0.82rem;font-weight:600;color:var(--text);line-height:1.4;margin-bottom:0.2rem;}
+.cert-issuer{font-size:0.74rem;color:var(--muted);}
+
+/* LEADERSHIP */
+.lead-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;}
+.lead-card{background:var(--bg2);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.5rem;transition:all 0.2s;display:flex;align-items:center;gap:0.85rem;}
+.lead-card:hover{border-color:var(--border2);transform:translateY(-2px);}
+.lead-icon{font-size:1.3rem;width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0;background:rgba(0,212,255,0.06);border:1px solid var(--border);}
+.lead-title{font-size:0.85rem;font-weight:700;color:var(--text);margin-bottom:0.15rem;}
+.lead-sub{font-size:0.76rem;color:var(--muted);}
+
+/* CONTACT */
+.contact-card{background:var(--bg2);border:1px solid var(--border);border-radius:28px;padding:4.5rem 3.5rem;text-align:center;position:relative;overflow:hidden;}
+.contact-card::before{content:'';position:absolute;top:-120px;left:50%;transform:translateX(-50%);width:500px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(0,212,255,0.06),transparent 70%);filter:blur(40px);}
+.contact-card h2{font-family:'Fraunces',serif;font-size:clamp(2rem,4vw,3rem);font-weight:600;margin-bottom:1rem;position:relative;color:var(--text);}
+.contact-card p{color:var(--muted);font-size:1rem;margin-bottom:2.25rem;position:relative;line-height:1.7;}
+.contact-links{display:flex;gap:0.75rem;justify-content:center;flex-wrap:wrap;position:relative;}
+
+footer{position:relative;z-index:1;border-top:1px solid var(--border);padding:2rem 3rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;background:var(--bg);}
+.footer-name{font-family:'Fraunces',serif;font-size:1rem;font-weight:600;color:var(--cyan);}
+.footer-links a{font-size:0.82rem;color:var(--muted);text-decoration:none;margin-left:1.5rem;}
+.footer-links a:hover{color:var(--cyan);}
+
+.reveal{opacity:0;transform:translateY(28px);transition:opacity 0.7s ease,transform 0.7s ease;}
+.reveal.visible{opacity:1;transform:none;}
+.t3d.reveal.visible{transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out,box-shadow .3s,border-color .3s,opacity .7s;}
+.d1{transition-delay:0.1s;}.d2{transition-delay:0.2s;}.d3{transition-delay:0.3s;}.d4{transition-delay:0.4s;}
+
+@media(max-width:900px){
+  .hero-inner{grid-template-columns:1fr;gap:3rem;}
+  .photo-side{order:-1;max-width:300px;margin:0 auto;}
+  .featured{grid-template-columns:1fr;}
+  nav{padding:1rem 1.5rem;}
+  .nh{display:none;}
+  .section{padding:4rem 1.5rem;}
+  .hero-section{padding:7rem 1.5rem 4rem;}
+  footer{padding:1.5rem;}
+  .contact-card{padding:3rem 1.5rem;}
+}
+</style>
+</head>
+<body>
+<nav>
+  <a href="#" class="nav-logo">Rahma Ras</a>
+  <div class="nav-links">
+    <a href="#projects" class="nh">Projects</a>
+    <a href="#experience" class="nh">Experience</a>
+    <a href="#teaching" class="nh">Teaching</a>
+    <a href="#education" class="nh">Education</a>
+    <a href="#skills" class="nh">Skills</a>
+    <a href="mailto:rasrahma06@gmail.com" class="nav-cta">Let's Talk</a>
+  </div>
+</nav>
+
+<div class="hero-section">
+  <canvas id="heroCanvas"></canvas>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="news-pill"><span class="news-tag">NEW</span><span class="news-txt">Course developer · <b>UMBC’s first graduate agentic AI course</b> · Senate approved · Fall 2027</span></div>
+      <div class="hero-badge"><div class="badge-dot"></div>M.S. Applied Data Science · UMBC · December 2026</div>
+      <div class="hero-name"><span class="first">Hi, I'm<br></span><span class="last">Rahma Ras</span></div>
+      <div class="role-stage" aria-label="Rahma Ras is an AI educator, data scientist, healthcare AI researcher, agentic AI course developer, and ML engineer">
+        <div class="role-bar"><svg viewBox="0 0 24 24" fill="none" stroke="#0c2a40" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span class="role-name">Rahma Ras is</span><span class="role-cursor"></span></div>
+        <div class="role-wheel" id="roleWheel"></div>
+      </div>
+      <p class="hero-sub">Data scientist and AI educator. M.S. in Applied Data Science at UMBC (December 2026), teaching assistant and course developer for UMBC’s first graduate course in agentic AI, and healthcare AI researcher.</p>
+      <div class="hero-btns">
+        <a href="https://rasrahma06-rahmaras-er-predictor.hf.space" target="_blank" class="btn btn-grad">▶ Live App</a>
+        <a href="https://github.com/RahmaRas" target="_blank" class="btn btn-white">GitHub</a>
+        <a href="https://linkedin.com/in/rahma-ras" target="_blank" class="btn btn-white">LinkedIn</a>
+        <a href="Rahma_Ras_CV.pdf" target="_blank" class="btn btn-cv">⬇ Download CV</a>
+      </div>
+      <div class="hero-stats">
+        <div class="h-stat"><div class="h-stat-val">1st</div><div class="h-stat-lbl">Agentic AI Course at UMBC</div></div>
+        <div class="h-stat"><div class="h-stat-val">4</div><div class="h-stat-lbl">Research Posters</div></div>
+        <div class="h-stat"><div class="h-stat-val">3.856</div><div class="h-stat-lbl">M.S. GPA</div></div>
+        <div class="h-stat"><div class="h-stat-val">0.95</div><div class="h-stat-lbl">Best AUC Score</div></div>
+      </div>
+    </div>
+    <div class="photo-side">
+      <div class="photo-glow-ring"></div>
+      <div class="photo-border-ring"></div>
+      <div class="skill-chip chip-a">🧬 Genomic AI</div>
+      <div class="skill-chip chip-b">🎓 AI Education</div>
+      <div class="skill-chip chip-c">📊 SQL + Tableau</div>
+      <div class="skill-chip chip-d">🤖 LLMs + RAG</div>
+      <div class="photo-card">
+        <img src="photo.jpg" alt="Rahma Ras" />
+        <div class="photo-badge"><div class="badge-dot"></div>AI Educator · Nashville, TN</div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint"><span>Scroll</span><div class="scroll-arrow">↓</div></div>
+</div>
+
+<section class="section section-dark" id="projects">
+  <div class="section-inner">
+    <div class="reveal"><div class="s-eyebrow">Work</div><div class="s-title">Featured Projects</div></div>
+    <div class="featured reveal">
+      <div class="feat-vis">
+        <svg width="0" height="0" style="position:absolute">
+          <defs>
+            <linearGradient id="rGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#00d4ff"/><stop offset="100%" stop-color="#1a6fff"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="ring-wrap">
+          <svg width="150" height="150" viewBox="0 0 150 150">
+            <circle class="ring-bg" cx="75" cy="75" r="65"/>
+            <circle class="ring-fill" cx="75" cy="75" r="65"/>
+          </svg>
+          <div class="ring-center"><div class="ring-val">0.95</div><div class="ring-sub">ROC-AUC</div></div>
+        </div>
+        <div class="feat-metrics">
+          <div class="feat-met"><div class="feat-met-val">780</div><div class="feat-met-lbl">Patients</div></div>
+          <div class="feat-met"><div class="feat-met-val">20K</div><div class="feat-met-lbl">Genes</div></div>
+          <div class="feat-met"><div class="feat-met-val">1,937</div><div class="feat-met-lbl">Validation Patients</div></div>
+        </div>
+      </div>
+      <div class="feat-body">
+        <div class="feat-badge-label">✦ Capstone · Deployed Live</div>
+        <h3>Evaluating Stability and Bias in AI Models of Breast Cancer ER Status</h3>
+        <p>Predicted breast cancer estrogen receptor (ER) status from TCGA RNA-seq data (780 patients, 20,530 genes). Logistic Regression reached the highest AUC (0.950), while Random Forest gave the most stable gene selection. Reduced an 8.1% subgroup accuracy gap to 3.6% with SMOTE, confirmed known markers (ESR1, GATA3) with SHAP, and validated on 1,937 METABRIC patients. Presented at CSEE and USG Research Days (2026).</p>
+        <div class="tags">
+          <span class="tag">Python</span><span class="tag">Scikit-learn</span><span class="tag">SHAP</span>
+          <span class="tag">Random Forest</span><span class="tag">SMOTE</span><span class="tag">Streamlit</span>
+          <span class="tag">TCGA RNA-seq</span><span class="tag">Docker</span>
+        </div>
+        <div class="feat-links">
+          <a href="https://rasrahma06-rahmaras-er-predictor.hf.space" target="_blank" class="feat-link feat-link-primary">▶ Live App</a>
+          <a href="https://github.com/RahmaRas/er-status-predictor" target="_blank" class="feat-link feat-link-ghost">GitHub →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="projects-grid">
+      <div class="proj-card reveal">
+        <div class="proj-cat cat-sql">SQL · Tableau · Python</div>
+        <h4>U.S. Healthcare Workforce Shortage Tracker</h4>
+        <p>Analyzed 39,000+ real HRSA government records using MySQL. Built interactive Tableau dashboard and Streamlit app revealing shortage patterns across all 50 states.</p>
+        <div class="tags">
+          <span class="tag">SQL</span><span class="tag">MySQL</span><span class="tag">Tableau</span>
+          <span class="tag">Streamlit</span><span class="tag">Plotly</span><span class="tag">HRSA Data</span>
+        </div>
+        <div class="feat-links" style="margin-top:0;">
+          <a href="https://public.tableau.com/app/profile/rahma.ras/viz/USHealthcareWorkforceShortageTracker/Dashboard2" target="_blank" class="feat-link feat-link-primary">📊 Tableau</a>
+          <a href="https://healthcare-shortage-dashboard.streamlit.app" target="_blank" class="feat-link feat-link-ghost">🐍 Streamlit</a>
+          <a href="https://github.com/RahmaRas/healthcare-workforce-shortage-sql" target="_blank" class="feat-link feat-link-purple">GitHub →</a>
+        </div>
+      </div>
+      <div class="proj-card reveal d1">
+        <div class="proj-cat cat-ai">AI Agent</div>
+        <h4>Conversational AI Agent</h4>
+        <p>Built voice-first AI agents with LangChain and LangGraph at Genaiva. Implemented RAG pipelines with vector databases and Twilio/Deepgram STT-TTS for real-time telephony inference.</p>
+        <div class="tags">
+          <span class="tag" style="background:rgba(245,158,11,0.06);color:#f59e0b;border-color:rgba(245,158,11,0.2);">LangChain</span>
+          <span class="tag" style="background:rgba(245,158,11,0.06);color:#f59e0b;border-color:rgba(245,158,11,0.2);">LangGraph</span>
+          <span class="tag" style="background:rgba(245,158,11,0.06);color:#f59e0b;border-color:rgba(245,158,11,0.2);">RAG</span>
+          <span class="tag" style="background:rgba(245,158,11,0.06);color:#f59e0b;border-color:rgba(245,158,11,0.2);">Twilio</span>
+        </div>
+      </div>
+      <div class="proj-card reveal d2">
+        <div class="proj-cat cat-ml">Deep Learning</div>
+        <h4>Variational Autoencoder — Facial Features</h4>
+        <p>Built and trained a VAE on the CelebA dataset to learn latent facial feature representations, exploring generative modelling and dimensionality reduction.</p>
+        <div class="tags"><span class="tag">PyTorch</span><span class="tag">VAE</span><span class="tag">CelebA</span><span class="tag">Generative AI</span></div>
+      </div>
+      <div class="proj-card reveal d3">
+        <div class="proj-cat cat-data">NLP</div>
+        <h4>ML for Misinformation Detection</h4>
+        <p>Developed classification models to detect misinformation, evaluated with cross-validation metrics across multiple architectures.</p>
+        <div class="tags"><span class="tag">NLP</span><span class="tag">Classification</span><span class="tag">Python</span></div>
+      </div>
+      <div class="proj-card reveal d4">
+        <div class="proj-cat cat-ethics">AI Ethics</div>
+        <h4>Ethical AI Governance Analysis</h4>
+        <p>Evaluated bias and fairness risks in ML systems, proposed evaluation frameworks for responsible deployment in high-stakes environments.</p>
+        <div class="tags">
+          <span class="tag" style="background:rgba(167,139,250,0.06);color:#a78bfa;border-color:rgba(167,139,250,0.2);">AI Fairness</span>
+          <span class="tag" style="background:rgba(167,139,250,0.06);color:#a78bfa;border-color:rgba(167,139,250,0.2);">Bias Analysis</span>
+          <span class="tag" style="background:rgba(167,139,250,0.06);color:#a78bfa;border-color:rgba(167,139,250,0.2);">Governance</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="experience">
+  <div class="section-inner">
+    <div class="reveal"><div class="s-eyebrow">Career</div><div class="s-title">Experience</div></div>
+    <div class="timeline">
+        <div class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-header"><span class="tl-role">Administration, Data and Records</span><span class="tl-company">Nashville International Academy, Nashville, TN</span><span class="tl-date">July 2026 – Present</span></div>
+          <ul class="tl-desc">
+            <li>Manage administrative data, scheduling records, and office communications to keep daily operations accurate and efficient</li>
+            <li>Ensure data accuracy for students in Tennessee’s Education Savings Account (ESA) and Education Freedom Scholarship (EFS) state programs</li>
+          </ul>
+        </div>
+        <div class="tl-item reveal d1">
+          <div class="tl-dot"></div>
+          <div class="tl-header"><span class="tl-role">Graduate Student Researcher</span><span class="tl-company">Laboratory for Healthcare Engineering, UMBC</span><span class="tl-date">Summer 2026 – Present</span></div>
+          <ul class="tl-desc">
+            <li>Study whether AI models recognize when clinical information is incomplete, testing if they diagnose or ask for more information</li>
+            <li>Generated 200+ modified versions of 10 physician-provided cases in Python and tested three Claude models in multiple-choice and open-ended formats</li>
+            <li>Co-author on the resulting manuscript in preparation</li>
+          </ul>
+        </div>
+        <div class="tl-item reveal d2">
+          <div class="tl-dot"></div>
+          <div class="tl-header"><span class="tl-role">Research Assistant, AI and Blockchain</span><span class="tl-company">Maryland Blockchain Association</span><span class="tl-date">Summer 2026</span></div>
+          <ul class="tl-desc">
+            <li>Researched decentralized AI, governance, and data provenance, and developed a conference presentation on trustworthy, verifiable AI</li>
+          </ul>
+        </div>
+      <div class="tl-item reveal d3">
+        <div class="tl-dot"></div>
+        <div class="tl-header"><span class="tl-role">Data Science Intern</span><span class="tl-company">Genaiva — Voice AI Startup</span><span class="tl-date">August 2025 – October 2025</span></div>
+        <ul class="tl-desc">
+          <li>Developed conversational AI agents using LangChain and LangGraph</li>
+          <li>Implemented RAG pipelines with vector databases for dynamic knowledge retrieval</li>
+          <li>Integrated STT/TTS APIs including Twilio and Deepgram for real-time inference</li>
+          <li>Debugged real-time inference pipelines with structured logging and health checks</li>
+        </ul>
+      </div>
+      <div class="tl-item reveal d4">
+        <div class="tl-dot"></div>
+        <div class="tl-header"><span class="tl-role">Operations Intern → Project Manager</span><span class="tl-company">SphereHub</span><span class="tl-date">July 2025 – Present</span></div>
+        <ul class="tl-desc">
+          <li>Designed data collection workflows using Google Forms and Apps Script</li>
+          <li>Automated onboarding processes for student housing platform users</li>
+          <li>Led weekly intern meetings and coordinated cross-functional deliverables</li>
+        </ul>
+      </div>
+      <div class="tl-item reveal d4">
+        <div class="tl-dot"></div>
+        <div class="tl-header"><span class="tl-role">Marketing Analyst Intern → Digital Marketing Coordinator</span><span class="tl-company">Amplify MedTech</span><span class="tl-date">May 2025 – September 2025</span></div>
+        <ul class="tl-desc">
+          <li>Improved audience engagement by 30% through data-driven campaign optimization</li>
+          <li>Built and analyzed performance dashboards using Google Sheets</li>
+          <li>Managed digital outreach campaigns reaching 1,000+ MedTech professionals</li>
+        </ul>
+      </div>
+      <div class="tl-item reveal d4">
+        <div class="tl-dot"></div>
+        <div class="tl-header"><span class="tl-role">Assistant Teacher</span><span class="tl-company">Catonsville Elementary — The Y of Central Maryland</span><span class="tl-date">2022 – 2023</span></div>
+        <ul class="tl-desc"><li>Supported students with homework, educational activities, and mentorship</li></ul>
+      </div>
+      <div class="tl-item reveal d4">
+        <div class="tl-dot"></div>
+        <div class="tl-header"><span class="tl-role">Data Analyst & Scheduler</span><span class="tl-company">M.I. Memorial Dental Hospital</span><span class="tl-date">2009 – 2011</span></div>
+        <ul class="tl-desc">
+          <li>Managed structured healthcare datasets for administrative reporting</li>
+          <li>Generated operational reports to support data-driven decision-making</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="teaching">
+  <div class="section-inner">
+    <div class="reveal"><div class="s-eyebrow">Teaching</div><div class="s-title">Teaching and Course Development</div></div>
+    <div class="teach-grid">
+      <div class="t3d feat reveal"><div class="t3d-icon">🎓</div>
+        <div><div class="t3d-stat">1st</div><div class="t3d-statlbl">Graduate agentic AI course at UMBC</div></div>
+        <div><h3>Teaching Assistant and Course Developer — Introduction to Agentic AI</h3><div class="t3d-meta">UMBC · Faculty lead: Dr. M. Ali Yousuf · Summer 2026 – Present</div>
+        <div class="feat-badges"><span>Faculty Senate approved</span><span>Launching Fall 2027</span><span>M.S. Applied Data Science + MPS Applied AI</span></div>
+        <ul><li>Developed UMBC’s first graduate course in agentic AI with Dr. Yousuf through three design-based research cycles, approved by the UMBC Faculty Senate with no changes requested to the course content.</li><li>Built and tested Colab notebooks on transformers, MicroGPT-style models, LLM workflows, tool use, memory, planning, and evaluation, and taught other graduate students as they tested the materials.</li><li>Added concept sections, video summaries, study guides, and quizzes to each lecture, and used student feedback to keep the course current.</li></ul>
+        <a class="t3d-link" href="https://site.ieee.org/baltimore/technical-colloquium-landing-page/poster-and-demo-presentations/" target="_blank">📌 First-author poster · IEEE Baltimore Colloquium 2026</a></div></div>
+      <div class="t3d reveal"><div class="t3d-icon">🤖</div><div class="t3d-stat">A → TA</div><div class="t3d-statlbl">First cohort, then teaching assistant</div><h3>Teaching Assistant — DATA 623 Generative AI</h3><div class="t3d-meta">UMBC · Instructor: Dr. M. Ali Yousuf</div><ul><li>Completed UMBC’s new graduate Generative AI course in its first cohort (Summer 2025, grade A).</li><li>Then served as its teaching assistant, teaching students in the course.</li></ul></div>
+      <div class="t3d reveal"><div class="t3d-icon">☁️</div><div class="t3d-stat">AWS → GCP</div><div class="t3d-statlbl">Course moved to Google Cloud</div><h3>Graduate Student Reviewer — Platforms for Big Data Processing</h3><div class="t3d-meta">UMBC · With Dr. M. Ali Yousuf · Summer 2026</div><ul><li>Reviewed and tested every lecture, including code and Google Cloud steps (Dataproc, Vertex AI, Agent Development Kit).</li><li>Supported the move from AWS and Databricks to Google Cloud and a new agentic AI unit.</li></ul><a class="t3d-link" href="https://site.ieee.org/baltimore/technical-colloquium-landing-page/poster-and-demo-presentations/" target="_blank">📌 Co-authored poster · IEEE 2026</a></div>
+      <div class="t3d reveal"><div class="t3d-icon">🚀</div><div class="t3d-stat">27 / 27</div><div class="t3d-statlbl">Participants rated it positively</div><h3>Mentor — Prompt to Prototype AI Hackathon</h3><div class="t3d-meta">Universities at Shady Grove · June 2026</div><ul><li>Mentored mainly non-computer-science students through vibe coding training and an on-campus build day.</li><li>Two groups are building businesses, and two more use their tools in educational programs.</li></ul><a class="t3d-link" href="https://site.ieee.org/baltimore/technical-colloquium-landing-page/poster-and-demo-presentations/" target="_blank">📌 Co-authored poster · IEEE 2026</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark" id="education">
+  <div class="section-inner">
+    <div class="reveal"><div class="s-eyebrow">Academic</div><div class="s-title">Education</div></div>
+    <div class="edu-grid reveal">
+      <div class="edu-card">
+        <div class="edu-degree">M.S., Applied Data Science</div>
+        <div class="edu-school">University of Maryland, Baltimore County (UMBC)</div>
+        <div class="edu-date">August 2024 – Expected December 2026</div>
+        <div class="edu-gpa">GPA 3.856 / 4.00</div>
+        <div class="edu-courses"><strong>Coursework:</strong> Big Data Processing · Data Management · Generative AI · Math Foundations of ML · Statistical Data Analysis · Data Science for Finance · Ethical Issues in Data Science · Probability & Statistics · Capstone in Data Science</div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-degree">B.Sc., Biological Sciences</div>
+        <div class="edu-school">Veer Bahadur Singh Purvanchal University (Shibli National College, Azamgarh), India</div>
+        <div class="edu-date">2011 · First Division</div>
+        <div class="edu-courses"><strong>Background:</strong> Biological sciences · Research methods · Scientific analysis — forming the foundation for biomedical AI applications</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="skills">
+  <div class="section-inner">
+    <div class="reveal"><div class="s-eyebrow">Toolkit</div><div class="s-title">Skills</div></div>
+    <div class="skills-grid">
+      <div class="skill-card reveal"><div class="skill-icon">🧬</div><h4>Machine Learning</h4><p>Scikit-learn · SHAP · InterpretML · XGBoost · Random Forest · cross-validation · statistical modeling</p></div>
+      <div class="skill-card reveal d1"><div class="skill-icon">🤖</div><h4>Generative AI</h4><p>LLMs · Transformers · RAG · LangChain · LangGraph · prompt engineering · vector databases</p></div>
+      <div class="skill-card reveal d2"><div class="skill-icon">🐍</div><h4>Programming & Data</h4><p>Python · SQL · MySQL · Pandas · NumPy · Tableau · Streamlit · Plotly · relational database design</p></div>
+      <div class="skill-card reveal d3"><div class="skill-icon">☁️</div><h4>Big Data & Systems</h4><p>Hadoop · Apache Spark · distributed systems · STT/TTS APIs · real-time inference</p></div>
+      <div class="skill-card reveal"><div class="skill-icon">🏥</div><h4>Healthcare & Bio</h4><p>RNA-seq analysis · TCGA datasets · biomedical AI · clinical data · SMOTE · bias correction</p></div>
+      <div class="skill-card reveal d1"><div class="skill-icon">🛠️</div><h4>Tools & Platforms</h4><p>GitHub · Docker · Hugging Face · Streamlit Cloud · Google Workspace · MS Office · HTML · Canva</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark">
+  <div class="section-inner">
+    <div class="reveal"><div class="s-eyebrow">Credentials</div><div class="s-title">Certifications</div></div>
+    <div class="certs-grid">
+      <div class="cert-card reveal"><div class="cert-icon">🩺</div><div><div class="cert-name">Google AI for Healthcare Professionals Specialization</div><div class="cert-issuer">Google · 4 courses · 2026</div></div></div>
+      <div class="cert-card reveal d1"><div class="cert-icon">✨</div><div><div class="cert-name">Google AI Essentials Specialization</div><div class="cert-issuer">Google · 5 courses · 2026</div></div></div>
+      <div class="cert-card reveal d2"><div class="cert-icon">🤖</div><div><div class="cert-name">Google AI Productivity & Prompt Engineering Specialization</div><div class="cert-issuer">Google · 2026</div></div></div>
+      <div class="cert-card reveal d3"><div class="cert-icon">🏅</div><div><div class="cert-name">Data Scientist Masters Program (with distinction)</div><div class="cert-issuer">Simplilearn · 2023</div></div></div>
+      <div class="cert-card reveal d1"><div class="cert-icon">🧠</div><div><div class="cert-name">Machine Learning Advanced Certification Training</div><div class="cert-issuer">Simplilearn · Code: 1658581</div></div></div>
+      <div class="cert-card reveal d2"><div class="cert-icon">🐍</div><div><div class="cert-name">Data Science with Python</div><div class="cert-issuer">Simplilearn · Code: 1743392</div></div></div>
+      <div class="cert-card reveal d3"><div class="cert-icon">📊</div><div><div class="cert-name">Data Science with R</div><div class="cert-issuer">Simplilearn · Code: 1635102</div></div></div>
+      <div class="cert-card reveal"><div class="cert-icon">⚡</div><div><div class="cert-name">Big Data Hadoop & Spark Developer</div><div class="cert-issuer">Simplilearn · Code: 1644920</div></div></div>
+      <div class="cert-card reveal d1"><div class="cert-icon">📈</div><div><div class="cert-name">Tableau Desktop 10</div><div class="cert-issuer">Simplilearn · Code: 3261842</div></div></div>
+      <div class="cert-card reveal d2"><div class="cert-icon">✅</div><div><div class="cert-name">Use AI Responsibly</div><div class="cert-issuer">Google · ID: X1YRV7BDZLNZ</div></div></div>
+      <div class="cert-card reveal d3"><div class="cert-icon">🚀</div><div><div class="cert-name">Maximize Productivity With AI Tools</div><div class="cert-issuer">Google · ID: V8GY3J3GGW4T</div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="section-inner">
+    <div class="reveal"><div class="s-eyebrow">Community</div><div class="s-title">Leadership, Honors & Service</div></div>
+    <div class="lead-grid">
+      <div class="lead-card reveal"><div class="lead-icon">💰</div><div><div class="lead-title">Treasurer</div><div class="lead-sub">Bio-computational and Engineering Student Organization, University System of Maryland · Oct 2024 – Present</div></div></div>
+      <div class="lead-card reveal d1"><div class="lead-icon">🎓</div><div><div class="lead-title">Member</div><div class="lead-sub">Information Systems Student Association, Universities at Shady Grove · Aug 2024 – Present</div></div></div>
+      <div class="lead-card reveal d2"><div class="lead-icon">🎤</div><div><div class="lead-title">Macklin Public Speaking Certificate</div><div class="lead-sub">2024</div></div></div>
+      <div class="lead-card reveal d3"><div class="lead-icon">🧾</div><div><div class="lead-title">IRS-Certified VITA Volunteer</div><div class="lead-sub">UMBC VITA Site · 2025 filing season</div></div></div>
+      <div class="lead-card reveal"><div class="lead-icon">🧭</div><div><div class="lead-title">Youth Program Coordinator</div><div class="lead-sub">Community Youth Program, Alabama · 2026</div></div></div>
+      <div class="lead-card reveal d1"><div class="lead-icon">👥</div><div><div class="lead-title">Youth Leader</div><div class="lead-sub">Community engagement & mentorship</div></div></div>
+      <div class="lead-card reveal d2"><div class="lead-icon">🏆</div><div><div class="lead-title">Montgomery County Business Hall of Fame Scholarship</div><div class="lead-sub">Universities at Shady Grove · 4 consecutive semesters, Fall 2024 – Spring 2026</div></div></div>
+      <div class="lead-card reveal d3"><div class="lead-icon">⭐</div><div><div class="lead-title">Intern of the Week</div><div class="lead-sub">UMBC Career Center · 2025</div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark">
+  <div class="section-inner">
+    <div class="contact-card reveal">
+      <h2>Let's work together.</h2>
+      <p>Let's talk about teaching, research, or building AI that matters. I'm interested in faculty roles and positions in data science, AI engineering, and ML research.<br>Based in Nashville, Tennessee · available for relocation and remote work.</p>
+      <div class="contact-links">
+        <a href="mailto:rasrahma06@gmail.com" class="btn btn-grad">rasrahma06@gmail.com</a>
+        <a href="https://linkedin.com/in/rahma-ras" target="_blank" class="btn btn-white">LinkedIn</a>
+        <a href="https://github.com/RahmaRas" target="_blank" class="btn btn-white">GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span class="footer-name">Rahma Ras</span>
+  <div class="footer-links">
+    <a href="mailto:rasrahma06@gmail.com">Email</a>
+    <a href="https://github.com/RahmaRas" target="_blank">GitHub</a>
+    <a href="https://linkedin.com/in/rahma-ras" target="_blank">LinkedIn</a>
+  </div>
+</footer>
+
+<script>
+const canvas = document.getElementById('heroCanvas');
+const ctx = canvas.getContext('2d');
+function resize(){canvas.width=window.innerWidth;canvas.height=window.innerHeight;}
+resize();window.addEventListener('resize',()=>{resize();initNodes();});
+
+// CIRCUIT BOARD NODES
+let nodes = [];
+let edges = [];
+const NODE_COUNT = 60;
+
+function initNodes(){
+  nodes = [];
+  edges = [];
+  for(let i=0;i<NODE_COUNT;i++){
+    nodes.push({
+      x: Math.random()*canvas.width,
+      y: Math.random()*canvas.height,
+      vx: (Math.random()-0.5)*0.3,
+      vy: (Math.random()-0.5)*0.3,
+      r: Math.random()*2+1,
+      pulse: Math.random()*Math.PI*2,
+      type: Math.random() > 0.8 ? 'hub' : 'node',
+      color: Math.random() > 0.6 ? '#00d4ff' : Math.random() > 0.5 ? '#1a6fff' : '#7c3aed'
+    });
+  }
+}
+initNodes();
+
+// DATA PACKETS traveling along edges
+let packets = [];
+for(let i=0;i<15;i++){
+  packets.push({
+    progress: Math.random(),
+    speed: Math.random()*0.004+0.002,
+    nodeA: Math.floor(Math.random()*NODE_COUNT),
+    nodeB: Math.floor(Math.random()*NODE_COUNT),
+    color: Math.random() > 0.5 ? '#00d4ff' : '#1a6fff'
+  });
+}
+
+function drawBg(){
+  ctx.fillStyle='rgba(5,10,18,0.92)';
+  ctx.fillRect(0,0,canvas.width,canvas.height);
+}
+
+function drawCircuit(){
+  // Draw edges (circuit lines)
+  for(let i=0;i<nodes.length;i++){
+    for(let j=i+1;j<nodes.length;j++){
+      const dx=nodes[i].x-nodes[j].x;
+      const dy=nodes[i].y-nodes[j].y;
+      const dist=Math.sqrt(dx*dx+dy*dy);
+      if(dist<180){
+        const alpha = (1-dist/180)*0.12;
+        ctx.save();
+        ctx.globalAlpha=alpha;
+        ctx.strokeStyle='#00d4ff';
+        ctx.lineWidth=0.8;
+        // Draw L-shaped circuit lines
+        ctx.beginPath();
+        ctx.moveTo(nodes[i].x,nodes[i].y);
+        ctx.lineTo(nodes[i].x,nodes[j].y);
+        ctx.lineTo(nodes[j].x,nodes[j].y);
+        ctx.stroke();
+        ctx.restore();
+      }
+    }
+  }
+
+  // Draw nodes
+  nodes.forEach((node,i)=>{
+    node.pulse+=0.025;
+    const glow = Math.sin(node.pulse)*0.3+0.5;
+
+    ctx.save();
+    ctx.globalAlpha=glow*0.7;
+    if(node.type==='hub'){
+      // Hub node - square chip
+      ctx.fillStyle=node.color;
+      ctx.shadowColor=node.color;
+      ctx.shadowBlur=10;
+      ctx.fillRect(node.x-3,node.y-3,6,6);
+      // Chip pins
+      ctx.fillRect(node.x-6,node.y-1,3,2);
+      ctx.fillRect(node.x+3,node.y-1,3,2);
+    } else {
+      // Regular node - circle
+      ctx.beginPath();
+      ctx.arc(node.x,node.y,node.r,0,Math.PI*2);
+      ctx.fillStyle=node.color;
+      ctx.shadowColor=node.color;
+      ctx.shadowBlur=6;
+      ctx.fill();
+    }
+    ctx.restore();
+
+    // Move nodes slowly
+    node.x+=node.vx;
+    node.y+=node.vy;
+    if(node.x<0||node.x>canvas.width) node.vx*=-1;
+    if(node.y<0||node.y>canvas.height) node.vy*=-1;
+  });
+
+  // Draw data packets
+  packets.forEach(p=>{
+    const a=nodes[p.nodeA];
+    const b=nodes[p.nodeB];
+    const dx=b.x-a.x;
+    const dy=b.y-a.y;
+    const dist=Math.sqrt(dx*dx+dy*dy);
+    if(dist<180){
+      const px=a.x+dx*p.progress;
+      const py=a.y+dy*p.progress;
+      ctx.save();
+      ctx.beginPath();
+      ctx.arc(px,py,2,0,Math.PI*2);
+      ctx.fillStyle=p.color;
+      ctx.shadowColor=p.color;
+      ctx.shadowBlur=8;
+      ctx.globalAlpha=0.9;
+      ctx.fill();
+      ctx.restore();
+      p.progress+=p.speed;
+      if(p.progress>1){
+        p.progress=0;
+        p.nodeA=Math.floor(Math.random()*NODE_COUNT);
+        p.nodeB=Math.floor(Math.random()*NODE_COUNT);
+      }
+    } else {
+      p.nodeA=Math.floor(Math.random()*NODE_COUNT);
+      p.nodeB=Math.floor(Math.random()*NODE_COUNT);
+    }
+  });
+}
+
+function animate(){
+  drawBg();
+  drawCircuit();
+  requestAnimationFrame(animate);
+}
+animate();
+
+// ROLE WHEEL
+const roles=['an AI educator','a data scientist','a healthcare AI researcher','an agentic AI course developer','an ML engineer'];
+const rw=document.getElementById('roleWheel');
+const rEls=roles.map(r=>{const d=document.createElement('div');d.className='role-item';d.textContent=r;rw.appendChild(d);return d;});
+let rc=0;
+function drawRoles(){const n=roles.length;rEls.forEach((e,i)=>{let d=i-rc;if(d>n/2)d-=n;if(d<-n/2)d+=n;const a=Math.abs(d);
+e.style.transform=`translateY(${d*58}px) rotateX(${-d*30}deg) scale(${1-a*0.08})`;
+e.style.opacity=a>1?0:(a===0?1:0.55);
+e.style.background=a===0?'#00d4ff':'rgba(255,255,255,0.10)';
+e.style.color=a===0?'#04263a':'#e6eef8';e.style.fontWeight=a===0?'700':'500';});}
+drawRoles();setInterval(()=>{rc=(rc+1)%roles.length;drawRoles();},2200);
+
+
+// 3D TILT
+document.querySelectorAll('.t3d').forEach(card=>{
+  card.addEventListener('mousemove',e=>{const r=card.getBoundingClientRect();const x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+    card.style.setProperty('--ry',((x-0.5)*14)+'deg');card.style.setProperty('--rx',((0.5-y)*12)+'deg');
+    card.style.setProperty('--gx',(x*100)+'%');card.style.setProperty('--gy',(y*100)+'%');});
+  card.addEventListener('mouseleave',()=>{card.style.setProperty('--ry','0deg');card.style.setProperty('--rx','0deg');});
+});
+// REVEAL
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible');}),{threshold:0.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+window.addEventListener('scroll',()=>document.querySelector('nav').classList.toggle('scrolled',scrollY>40));
+</script>
+</body>
+</html>
